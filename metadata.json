@@ -1,0 +1,6 @@
+{
+  "name": "খাদ্য তালিকা ও পুষ্টি ট্র্যাকার",
+  "description": "একটি খাদ্য তালিকা তৈরির অ্যাপ, যাতে পুষ্টিগুণ এবং ক্যালোরির হিসাব রাখা যায় এবং মোটা থেকে চিকন হওয়ার গাইডলাইন ও পরামর্শ পাওয়া যায়।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
